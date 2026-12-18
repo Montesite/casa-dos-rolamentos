@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.casadosrolamentossm.com.br/sitemap.xml
+Sitemap: https://casadosrolamentossm.com.br/sitemap.xml
